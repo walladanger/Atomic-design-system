@@ -2,6 +2,14 @@
 
 Atomic design system is a Windows desktop design system for AI chat and agent apps. It keeps a soft, tactile look: pill controls on quiet wells, lifted cards, one saturated blue, and a strict status grammar. It is **provider-agnostic**: no model vendor owns its colours, copy or layout.
 
+## Example
+
+![Atomic design system window, light theme](screenshots/atomic-window-light.png)
+
+![Atomic design system window, dark theme](screenshots/atomic-window-dark.png)
+
+More in [`screenshots/`](screenshots): the settings window and the cover, in both themes.
+
 ## Principles
 
 1. **One blue.** `brand` (#006AFF) is the only saturated hue: the primary action, focus and "running". Everything else is ink on paper.
