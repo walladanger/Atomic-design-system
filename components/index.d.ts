@@ -1,4 +1,4 @@
-// Tactile: CSS-class components. Props describe the markup each class expects.
+// Atomic design system: CSS-class components. Props describe the markup each class expects.
 export interface ButtonProps { /** Pill buttons in nine variants; one brand-blue primary per view. */ className?: string; children?: unknown; }
 export interface KeycapProps { /** Keyboard chords in DM Mono on an 18px cap. */ className?: string; children?: unknown; }
 export interface SegmentedProps { /** Two to five mutually exclusive views. */ className?: string; children?: unknown; }

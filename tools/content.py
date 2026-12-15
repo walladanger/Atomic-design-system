@@ -9,9 +9,9 @@ for f in ['Figtree-var-latin.woff2','Figtree-var-latin-ext.woff2','DMMono-400-la
     shutil.copy(f'{A}/fonts/{f}',P+'/fonts/'+f)
 # logo (original)
 LOGO='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><rect width="64" height="64" rx="18" fill="#101112"/><rect x="14" y="16" width="36" height="12" rx="6" fill="#ffffff"/><rect x="14" y="36" width="22" height="12" rx="6" fill="#ffffff" opacity=".55"/><circle cx="44" cy="42" r="6" fill="#006aff"/></svg>'''
-LOGOW='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64"><rect width="64" height="64" rx="18" fill="#101112"/><rect x="14" y="16" width="36" height="12" rx="6" fill="#ffffff"/><rect x="14" y="36" width="22" height="12" rx="6" fill="#ffffff" opacity=".55"/><circle cx="44" cy="42" r="6" fill="#006aff"/><text x="80" y="43" font-family="Figtree, Inter, system-ui, sans-serif" font-size="30" font-weight="600" letter-spacing="-1.2" fill="#101112">Tactile</text></svg>'''
-w('assets/Brand/tactile-mark.svg',LOGO); w('assets/Brand/tactile-wordmark.svg',LOGOW)
-w('assets/Brand/README.md','# Brand\n\nThe Tactile mark: two keys on an ink tile, and one brand-blue dot for "something is happening". Use the mark at 22px or larger. On dark grounds the ink tile stays; never recolour the dot.\n')
+LOGOW='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64"><rect width="64" height="64" rx="18" fill="#101112"/><rect x="14" y="16" width="36" height="12" rx="6" fill="#ffffff"/><rect x="14" y="36" width="22" height="12" rx="6" fill="#ffffff" opacity=".55"/><circle cx="44" cy="42" r="6" fill="#006aff"/><text x="80" y="43" font-family="Figtree, Inter, system-ui, sans-serif" font-size="30" font-weight="600" letter-spacing="-1.2" fill="#101112">Atomic</text></svg>'''
+w('assets/Brand/atomic-mark.svg',LOGO); w('assets/Brand/atomic-wordmark.svg',LOGOW)
+w('assets/Brand/README.md','# Brand\n\nThe Atomic design system mark: two keys on an ink tile, and one brand-blue dot for "something is happening". Use the mark at 22px or larger. On dark grounds the ink tile stays; never recolour the dot.\n')
 PROV=[('anthropic','Anthropic'),('openai','OpenAI'),('gemini-color','Google Gemini'),('xai','xAI'),('mistral-color','Mistral'),('deepseek-color','DeepSeek'),('groq','Groq'),('ollama','Ollama'),('openrouter','OpenRouter'),('meta-color','Meta Llama'),('qwen-color','Qwen'),('lmstudio','LM Studio')]
 for f,_ in PROV: shutil.copy(f'{A}/logos/{f}.svg',P+f'/assets/Providers/{f}.svg')
 w('assets/Providers/README.md','# Providers\n\nVendor marks, shown only inside the neutral `.logo` disc (the `badge` token with a `badge-ring`). Single-ink marks (Anthropic, OpenAI, xAI, Groq, Ollama, OpenRouter, LM Studio) are black ink. Never recolour a mark, never use a vendor colour anywhere else in the UI. Marks belong to their owners and identify the provider only.\n')
@@ -37,7 +37,7 @@ MIN='<svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor" stroke-wid
 MAX='<svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1"/></svg>'
 CLS='<svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0 0 10" stroke="currentColor" stroke-width="1"/></svg>'
 CAPTION=f'<div class="tx-caption"><button aria-label="Minimise">{MIN}</button><button aria-label="Maximise">{MAX}</button><button class="close" aria-label="Close">{CLS}</button></div>'
-MARKIMG='<img class="m" src="../../assets/Brand/tactile-mark.svg" alt="">'
+MARKIMG='<img class="m" src="../../assets/Brand/atomic-mark.svg" alt="">'
 def prev(group,h,body,sub=''):
     s=f' subtitle="{sub}"' if sub else ''
     return f'<!-- @dsCard group="{group}" height={h}{s} -->\n<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>\n{body}\n<script>document.querySelectorAll("[data-toggle]").forEach(function(b){{b.addEventListener("click",function(){{b.classList.toggle("on")}})}});</script>\n</body></html>\n'
@@ -77,10 +77,10 @@ pm=''.join(f'<div class="tk-li" style="min-height:46px">{mark(f)}<div class="bod
 C['ProviderMark']=('Providers',300,
  lbl('Every provider sits on the same neutral disc')+row(''.join(mark(f) for f,_ in PROV),12)+lbl('Sizes')+row(mark('anthropic','logo logo--xs')+mark('openai','logo logo--sm')+mark('gemini-color')+mark('mistral-color','logo logo--lg')+'<span class="tk-ico tk-ico--mark">C</span>')+
  '<div class="tk-list" style="max-width:420px">'+''.join(f'<div class="tk-li">{mark(f)}<div class="body"><div class="t">{n}</div><div class="d">{d}</div></div><span class="tk-chip tk-chip--sm {c}">{s}</span></div>' for f,n,d,c,s in [('anthropic','Anthropic','API key · 3 models','tk-chip--green','Connected'),('openai','OpenAI','API key · 5 models','tk-chip--green','Connected'),('ollama','Ollama','localhost:11434','tk-chip--line','Local')])+'</div>',
- 'Vendor marks in a neutral disc; never a vendor colour.','''The provider-agnostic rule of Tactile.
+ 'Vendor marks in a neutral disc; never a vendor colour.','''The provider-agnostic rule of Atomic design system.
 
 - A provider is shown by its own mark inside `.logo`: a 30px disc on `badge` with an inset `badge-ring`; the mark fills 74%. Sizes `logo--xs` 18, `logo--sm` 22, `logo--lg` 44.
-- Never recolour a mark, and never take a vendor colour into the UI: no orange for one provider, green for another. Status, selection and focus always use the Tactile tokens.
+- Never recolour a mark, and never take a vendor colour into the UI: no orange for one provider, green for another. Status, selection and focus always use the Atomic design system tokens.
 - No mark yet? Use `tk-ico tk-ico--mark` with the provider's initial.
 - Copy is provider-neutral: "model", "provider", "API key"; name a vendor only where the user picked it.''')
 C['Input']=('Forms',230,'<div style="display:grid;gap:14px;max-width:420px">'
@@ -146,7 +146,7 @@ C['WindowFrame']=('Shell',560,f'<div class="tx-win" style="height:520px">{titleb
 - No traffic-light room on the left: the band starts at 20px, or at 272px past an open sidebar.
 - The window is `well` with `sh-pop`; content sits on `paper` in a panel with a 16px top-left radius.''')
 C['Sidebar']=('Shell',480,f'<div class="tx-win" style="width:300px;height:440px"><div class="tx-body" style="padding-top:8px">{sidebar()}</div></div>',
- 'A floating 260px panel: workspace chip, rows, status dots.','The sidebar is a 260px box painting a lifted panel (`lift`, radius 16, `sh-card`) with an 8px gutter. The workspace chip shows the Tactile mark and a mono path. Rows are 34px pills: a status dot, a one-line title, quiet meta or a chord. Group headers are 12px semibold `ink-3`, sentence case, with a count. Collapsed, it becomes a 52px rail of 32px cells.')
+ 'A floating 260px panel: workspace chip, rows, status dots.','The sidebar is a 260px box painting a lifted panel (`lift`, radius 16, `sh-card`) with an 8px gutter. The workspace chip shows the Atomic design system mark and a mono path. Rows are 34px pills: a status dot, a one-line title, quiet meta or a chord. Group headers are 12px semibold `ink-3`, sentence case, with a count. Collapsed, it becomes a 52px rail of 32px cells.')
 C['ChatTurn']=('Shell',420,f'<div class="tx-content" style="margin:0;border-radius:16px;height:400px">{thread()}</div>',
  'User bubble, tool cards, reasoning label and reply.','User turns are right-aligned `panel` bubbles (74% max width). A turn summary collapses the work ("Worked for 48s · 3 tools"). Tool cards are `lift` with an inset `bd` ring: dot, tool name, mono argument, duration; output below in mono. Errors swap to `critical-wash`. The reply is plain text on paper, with a `reasoning` label when thinking is shown, and hover actions underneath.')
 C['Composer']=('Shell',230,f'<div style="max-width:720px">{composer(False)}</div>',
@@ -157,9 +157,9 @@ C['SettingsWindow']=('Shell',470,
  '<section class="tx-setpane"><div class="tk-bar"><h3 class="t-title" style="margin:0">Model providers</h3><span class="grow"></span><button class="btn btn-t sm">Add provider</button></div>'
  '<div class="tk-list">'+''.join(f'<div class="tk-li">{mark(f)}<div class="body"><div class="t">{n}</div><div class="d">{d}</div></div><span class="tk-chip tk-chip--sm {c}">{s}</span></div>' for f,n,d,c,s in [('anthropic','Anthropic','Default for chat','tk-chip--green','Connected'),('gemini-color','Google Gemini','2 models','tk-chip--green','Connected'),('xai','xAI','Key missing','tk-chip--amber','Needs key'),('lmstudio','LM Studio','localhost:1234','tk-chip--line','Local')])+'</div>'
  '<div class="tk-setrow"><div class="body"><div class="t">Fall back to another provider</div><div class="d">If the default refuses or is down, try the next connected one.</div></div><button class="tk-switch on" data-toggle aria-label="Fallback"></button></div></section></div></div></div>',
- 'Settings in its own window: nav well and a pane.','Settings opens as its own window with the same Windows band. A 220px nav on `well` (rows like the sidebar) and a pane on `paper` with a `tk-bar` title row. The provider list is the canonical provider-agnostic surface: every vendor on the same disc, status as chips in Tactile tones.')
+ 'Settings in its own window: nav well and a pane.','Settings opens as its own window with the same Windows band. A 220px nav on `well` (rows like the sidebar) and a pane on `paper` with a `tk-bar` title row. The provider list is the canonical provider-agnostic surface: every vendor on the same disc, status as chips in Atomic design system tones.')
 C['Onboarding']=('Shell',440,
- '<div class="tx-win" style="height:420px"><div class="tx-ob" style="flex:1"><div class="tx-ob-rail" style="padding-top:28px"><img src="../../assets/Brand/tactile-mark.svg" width="32" height="32" alt=""><div class="st"><i>1</i>Welcome</div><div class="st on"><i>2</i>Pick a model</div><div class="st"><i>3</i>Try it</div></div>'
+ '<div class="tx-win" style="height:420px"><div class="tx-ob" style="flex:1"><div class="tx-ob-rail" style="padding-top:28px"><img src="../../assets/Brand/atomic-mark.svg" width="32" height="32" alt=""><div class="st"><i>1</i>Welcome</div><div class="st on"><i>2</i>Pick a model</div><div class="st"><i>3</i>Try it</div></div>'
  '<div class="tx-ob-main"><div class="t-title">Where should answers come from?</div><div class="cap">Connect any provider, or run a model on this PC. You can add more later.</div><div class="tx-grid">'
  +''.join(f'<button class="tx-opt{" on" if i==0 else ""}">{mark(f)}<div><div class="t">{n}</div><div class="d">{d}</div></div></button>' for i,(f,n,d) in enumerate([('anthropic','Anthropic','API key'),('openai','OpenAI','API key'),('gemini-color','Google Gemini','API key'),('openrouter','OpenRouter','Many models, one key'),('ollama','Ollama','Runs on this PC'),('lmstudio','LM Studio','Runs on this PC')]))+
  '</div><div style="display:flex;gap:8px;margin-top:auto"><span class="grow" style="flex:1"></span><button class="btn btn-g">Back</button><button class="btn btn-blue">Continue</button></div></div></div></div>',
@@ -171,16 +171,16 @@ for n,(g,h,body,summ,readme) in C.items():
 # cover
 w('components/Cover/preview.html',prev('Overview',400,
  f'<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:center;padding:20px 8px">'
- '<div><img src="../../assets/Brand/tactile-wordmark.svg" alt="Tactile" style="height:44px;width:auto;margin-bottom:18px"><div class="t-display" style="font-size:30px">Soft, quiet, provider-agnostic.</div>'
+ '<div><img src="../../assets/Brand/atomic-wordmark.svg" alt="Atomic design system" style="height:44px;width:auto;margin-bottom:18px"><div class="t-display" style="font-size:30px">Soft, quiet, provider-agnostic.</div>'
  '<p class="t-body" style="color:var(--ink-2);max-width:42ch">A Windows desktop design system for AI apps: pill controls, one brand blue, a five-state status grammar, and every model provider on the same neutral disc.</p>'
  f'<div class="hstack" style="gap:8px;flex-wrap:wrap">{"".join(mark(f,"logo logo--sm") for f,_ in PROV[:8])}</div></div>'
  f'<div class="tx-win" style="height:340px">{titlebar("Provider layer","3 tools")}<div class="tx-body"><main class="tx-content" style="margin:0">{thread()}{composer(False)}</main></div></div></div>'))
-dts='// Tactile: CSS-class components. Props describe the markup each class expects.\n'+''.join(f'export interface {n}Props {{ /** {C[n][3]} */ className?: string; children?: unknown; }}\n' for n in order)
+dts='// Atomic design system: CSS-class components. Props describe the markup each class expects.\n'+''.join(f'export interface {n}Props {{ /** {C[n][3]} */ className?: string; children?: unknown; }}\n' for n in order)
 w('components/index.d.ts',dts)
 # brand book
-w('README.md','''# Tactile
+w('README.md','''# Atomic design system
 
-Tactile is a Windows desktop design system for AI chat and agent apps. It keeps a soft, tactile look: pill controls on quiet wells, lifted cards, one saturated blue, and a strict status grammar. It is **provider-agnostic**: no model vendor owns its colours, copy or layout.
+Atomic design system is a Windows desktop design system for AI chat and agent apps. It keeps a soft, tactile look: pill controls on quiet wells, lifted cards, one saturated blue, and a strict status grammar. It is **provider-agnostic**: no model vendor owns its colours, copy or layout.
 
 ## Principles
 
@@ -229,7 +229,7 @@ Load `tokens.css`, then `components/bundle.css`. Components are CSS classes: the
 
 ## Credits
 
-Tactile is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. Tactile has its own name and mark and is not affiliated with Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
+Atomic design system is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. It is an independent design system with its own mark; it is not made, endorsed or maintained by Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
 ''')
 now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 groups=[]
@@ -237,8 +237,8 @@ seen=[]
 for n in ['Cover']+order:
     g='Overview' if n=='Cover' else C[n][0]
     if g not in seen: seen.append(g)
-idx={"v":3,"layout":"files","createdOnFiles":{"v":1,"at":now},"title":"Tactile","namespace":"Tactile","libraries":[],"sections":{},
+idx={"v":3,"layout":"files","createdOnFiles":{"v":1,"at":now},"title":"Atomic design system","namespace":"Atomic","libraries":[],"sections":{},
  "groups":seen,"assetGroups":{"Brand":{"files":{}},"Providers":{"files":{}}},"blobs":{},"docs":{"sections":[]},
- "lastChange":{"by":"Claude","at":now,"via":"Claude Code · atomic-agent desktop","note":"Tactile: Windows desktop system derived from the Soft Tactile stylesheet, provider-agnostic."}}
+ "lastChange":{"by":"Claude","at":now,"via":"Claude Code · atomic-agent desktop","note":"Atomic design system: Windows desktop system derived from the Soft Tactile stylesheet, provider-agnostic."}}
 json.dump(idx,open(P+'/design-system.json','w'),indent=1)
 print(order)

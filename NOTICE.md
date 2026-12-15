@@ -1,6 +1,6 @@
 # Notices
 
-Tactile is derived from the desktop app of Atomic Agent (https://github.com/AtomicBot-ai/atomic-agent), used under the MIT licence:
+Atomic design system is derived from the desktop app of Atomic Agent (https://github.com/AtomicBot-ai/atomic-agent), used under the MIT licence:
 
 > MIT License — Copyright (c) 2026 Atomic Bot
 >
@@ -10,4 +10,4 @@ Tactile is derived from the desktop app of Atomic Agent (https://github.com/Atom
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Tactile is not affiliated with Atomic Bot. Fonts in `fonts/` are under the SIL Open Font Licence (texts alongside). Provider marks in `assets/Providers/` belong to their owners and only identify each provider.
+It is an independent design system and is not made, endorsed or maintained by Atomic Bot. Fonts in `fonts/` are under the SIL Open Font Licence (texts alongside). Provider marks in `assets/Providers/` belong to their owners and only identify each provider.

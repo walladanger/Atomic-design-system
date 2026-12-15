@@ -462,7 +462,7 @@ button.tk-hint:hover{background:var(--hover);color:var(--ink)}
 .set-khost-add input{width:100%;box-sizing:border-box;font:inherit;font-size:var(--fs-ui);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 8px}
 .set-whk-form .set-tbacts{display:flex;justify-content:flex-end;gap:8px}
 
-/* ===== Tactile additions: preview base + Windows desktop shell ===== */
+/* ===== Atomic design system additions: preview base + Windows desktop shell ===== */
 body{overflow:auto;padding:16px;background:var(--well)}
 :root{--t-state:120ms;--t-panel:180ms;--ease:cubic-bezier(.2,.7,.3,1)}
 /* Window */

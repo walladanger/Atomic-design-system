@@ -6,7 +6,7 @@ css=re.sub(r'\n\s*\n+','\n',css)
 css=css.replace('--on-critical-muted:#F4C7C4','--on-critical-muted:#FFECEB')
 assert 'tomic' not in css
 extra=r'''
-/* ===== Tactile additions: preview base + Windows desktop shell ===== */
+/* ===== Atomic design system additions: preview base + Windows desktop shell ===== */
 body{overflow:auto;padding:16px;background:var(--well)}
 :root{--t-state:120ms;--t-panel:180ms;--ease:cubic-bezier(.2,.7,.3,1)}
 /* Window */

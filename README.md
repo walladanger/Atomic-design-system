@@ -1,6 +1,6 @@
-# Tactile
+# Atomic design system
 
-Tactile is a Windows desktop design system for AI chat and agent apps. It keeps a soft, tactile look: pill controls on quiet wells, lifted cards, one saturated blue, and a strict status grammar. It is **provider-agnostic**: no model vendor owns its colours, copy or layout.
+Atomic design system is a Windows desktop design system for AI chat and agent apps. It keeps a soft, tactile look: pill controls on quiet wells, lifted cards, one saturated blue, and a strict status grammar. It is **provider-agnostic**: no model vendor owns its colours, copy or layout.
 
 ## Principles
 
@@ -49,4 +49,4 @@ Load `tokens.css`, then `components/bundle.css`. Components are CSS classes: the
 
 ## Credits
 
-Tactile is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. Tactile has its own name and mark and is not affiliated with Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
+Atomic design system is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. It is an independent design system with its own mark; it is not made, endorsed or maintained by Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
