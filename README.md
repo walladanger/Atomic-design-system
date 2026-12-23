@@ -68,3 +68,9 @@ Load `tokens.css`, then `components/bundle.css`. Components are CSS classes: the
 ## Credits
 
 Atomic design system is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. It is an independent design system with its own mark; it is not made, endorsed or maintained by Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
+
+## Gallery
+
+See [screenshots/README.md](screenshots/README.md) for every component and screen in light and dark.
+
+![](screenshots/react/react-demo-light.png)
