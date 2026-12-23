@@ -1,0 +1,9 @@
+{
+  "name": "atomic-design-system",
+  "private": true,
+  "workspaces": ["packages/atomic-css", "packages/atomic-react"],
+  "scripts": {
+    "build": "npm run build -w atomic-react",
+    "typecheck": "npm run typecheck -w atomic-react"
+  }
+}

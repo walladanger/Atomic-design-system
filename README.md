@@ -10,6 +10,16 @@ Atomic design system is a Windows desktop design system for AI chat and agent ap
 
 More in [`screenshots/`](screenshots): the settings window and the cover, in both themes.
 
+
+## Install as packages
+
+Two packages live in `packages/`:
+
+- **`atomic-css`**: the whole system as one stylesheet, with fonts, tokens and provider logos. Works with any framework.
+- **`atomic-react`**: typed React components (buttons, controls, the Windows title bar and sidebar, chat turns, composer, modal) built on those classes.
+
+See each package's README. To build locally: `npm install` then `npm run build` at the repository root.
+
 ## Principles
 
 1. **One blue.** `brand` (#006AFF) is the only saturated hue: the primary action, focus and "running". Everything else is ink on paper.
