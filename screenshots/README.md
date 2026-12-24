@@ -2,6 +2,54 @@
 
 Every component and the React demo, in light and dark. Regenerate with `node tools/gallery.cjs . screenshots/components` (needs Playwright).
 
+## Starter app (`templates/starter`)
+
+### Empty state
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-empty-light.png) | ![](starter/starter-empty-dark.png) |
+
+### Streaming a reply
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-streaming-light.png) | ![](starter/starter-streaming-dark.png) |
+
+### Finished reply
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-reply-light.png) | ![](starter/starter-reply-dark.png) |
+
+### Model picker
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-model-picker-light.png) | ![](starter/starter-model-picker-dark.png) |
+
+### Provider not connected
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-error-light.png) | ![](starter/starter-error-dark.png) |
+
+### Delete confirmation
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-delete-light.png) | ![](starter/starter-delete-dark.png) |
+
+### Settings
+
+| Light | Dark |
+|---|---|
+| ![](starter/starter-settings-light.png) | ![](starter/starter-settings-dark.png) |
+
+### Phone (390×844)
+
+![](starter/starter-mobile.png)
+
 ## React demo (`atomic-react`)
 
 ### The whole app shell

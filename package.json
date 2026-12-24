@@ -1,9 +1,14 @@
 {
   "name": "atomic-design-system",
   "private": true,
-  "workspaces": ["packages/atomic-css", "packages/atomic-react"],
+  "workspaces": [
+    "packages/atomic-css",
+    "packages/atomic-react",
+    "templates/*"
+  ],
   "scripts": {
-    "build": "npm run build -w atomic-react",
-    "typecheck": "npm run typecheck -w atomic-react"
+    "build": "npm run build -w atomic-react && npm run build -w atomic-starter",
+    "typecheck": "npm run typecheck -w atomic-react && npm run typecheck -w atomic-starter",
+    "starter": "npm run build -w atomic-react && npm run dev -w atomic-starter"
   }
 }
