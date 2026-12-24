@@ -11,6 +11,14 @@ Atomic design system is a Windows desktop design system for AI chat and agent ap
 More in [`screenshots/`](screenshots): the settings window and the cover, in both themes.
 
 
+## Starter app
+
+`templates/starter` is a ready-to-run chat app (web and Tauri desktop) built on the packages. Run `npm install && npm run starter`. See its [README](templates/starter/README.md).
+
+## Extending it
+
+[`PROMPT.md`](PROMPT.md) is a detailed brief for a coding agent. It covers real providers, the remaining screens, a Tailwind preset, a shadcn-style CLI, Storybook, Figma tokens, icons, publishing and a Helix starter, all held to the same fidelity rules.
+
 ## Install as packages
 
 Two packages live in `packages/`:
