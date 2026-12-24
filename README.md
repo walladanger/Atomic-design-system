@@ -10,6 +10,16 @@ Atomic design system is a Windows desktop design system for AI chat and agent ap
 
 More in [`screenshots/`](screenshots): the settings window and the cover, in both themes.
 
+
+## Install as packages
+
+Two packages live in `packages/`:
+
+- **`atomic-css`**: the whole system as one stylesheet, with fonts, tokens and provider logos. Works with any framework.
+- **`atomic-react`**: typed React components (buttons, controls, the Windows title bar and sidebar, chat turns, composer, modal) built on those classes.
+
+See each package's README. To build locally: `npm install` then `npm run build` at the repository root.
+
 ## Principles
 
 1. **One blue.** `brand` (#006AFF) is the only saturated hue: the primary action, focus and "running". Everything else is ink on paper.
@@ -58,3 +68,9 @@ Load `tokens.css`, then `components/bundle.css`. Components are CSS classes: the
 ## Credits
 
 Atomic design system is derived from the open-source desktop app of Atomic Agent (MIT licence, copyright 2026 Atomic Bot): the layout, tokens and kit come from its "Soft Tactile" stylesheet. It is an independent design system with its own mark; it is not made, endorsed or maintained by Atomic Bot. Figtree, Inter and DM Mono are under the SIL Open Font Licence (see `fonts/`). Provider marks belong to their owners and are used only to identify each provider.
+
+## Gallery
+
+See [screenshots/README.md](screenshots/README.md) for every component and screen in light and dark.
+
+![](screenshots/react/react-demo-light.png)

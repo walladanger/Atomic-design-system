@@ -1,0 +1,18 @@
+{
+  "name": "atomic-css",
+  "version": "0.1.0",
+  "description": "Atomic design system: tokens, light and dark themes, the tk- kit and the tx- Windows desktop shell, as plain CSS.",
+  "license": "MIT",
+  "style": "atomic.css",
+  "main": "atomic.css",
+  "exports": {
+    ".": "./atomic.css",
+    "./atomic.css": "./atomic.css",
+    "./fonts.css": "./fonts.css",
+    "./tokens.json": "./tokens.json",
+    "./fonts/*": "./fonts/*",
+    "./providers/*": "./providers/*"
+  },
+  "files": ["atomic.css", "fonts.css", "fonts", "tokens.json", "providers", "README.md", "LICENSE", "NOTICE.md"],
+  "sideEffects": ["*.css"]
+}
